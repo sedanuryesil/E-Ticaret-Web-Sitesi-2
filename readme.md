@@ -1,3 +1,5 @@
+
+
 # LUCEA - E-Ticaret Web Sitesi
 
 LUCEA, kozmetik ve kişisel bakım ürünlerinin satışına yönelik geliştirilmiş dinamik bir e-ticaret platformudur. Kullanıcı dostu arayüzü ve kapsamlı veritabanı yönetimi ile uçtan uca bir alışveriş deneyimi sunar.
@@ -13,10 +15,11 @@ LUCEA, kozmetik ve kişisel bakım ürünlerinin satışına yönelik geliştiri
 
 ## 🛠️ Kullanılan Teknolojiler
 
-* **Front-End:** HTML5, CSS3, JavaScript
-* **Back-End:** PHP
-* **Veritabanı:** MySQL / PHPMyAdmin
+* **Ön Yüz (Front-End):** HTML, CSS, JavaScript
+* **Arka Yüz (Back-End):** PHP
+* **Veritabanı:** MySQL / phpMyAdmin
 * **Sunucu Ortamı:** XAMPP
 
 ---
-*Bu proje Sinop Üniversitesi Bilgisayar Programcılığı eğitimi sürecinde geliştirilmiştir.*
+
+*Bu proje Sinop Üniversitesi Bilgisayar Programcılığı eğitim sürecinde geliştirilmiştir.*
