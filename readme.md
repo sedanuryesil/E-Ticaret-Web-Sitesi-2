@@ -4,7 +4,7 @@
 
 LUCEA, kozmetik ve kişisel bakım ürünlerinin satışına yönelik geliştirilmiş dinamik bir e-ticaret platformudur. Kullanıcı dostu arayüzü ve kapsamlı veritabanı yönetimi ile uçtan uca bir alışveriş deneyimi sunar.
 
-## 🚀 Özellikler
+## 🛠️ Özellikler
 
 * **Kullanıcı Yönetimi:** Kayıt olma, güvenli giriş yapma ve oturumu kapatma fonksiyonları.
 * **Ürün Kataloğu & Kategoriler:** Ürünlerin kategorilerine göre listelenmesi, detaylı ürün kartları (stok adedi, fiyat, açıklama).
@@ -13,7 +13,7 @@ LUCEA, kozmetik ve kişisel bakım ürünlerinin satışına yönelik geliştiri
 * **Ödeme & Sipariş Süreci:** Adres ve kart bilgilerinin alındığı ödeme ekranı, siparişlerin veritabanına kaydedilmesi.
 * **İletişim & Destek:** İletişim bilgileri ve yönetim kadrosunu içeren bilgi sayfası.
 
-## 🛠️ Kullanılan Teknolojiler
+## 💻 Kullanılan Teknolojiler
 
 * **Ön Yüz (Front-End):** HTML, CSS, JavaScript
 * **Arka Yüz (Back-End):** PHP
